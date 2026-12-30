@@ -63,3 +63,5 @@ and as a teaching aid during web development (explaining concepts, troubleshooti
 understanding). It was not used to design, generate, or compose the core analytical, technical, or
 conceptual components of this project. All primary ideas, decisions, and project outcomes remain the
 author's own.
+Claude was later used to redraw the charts and to help revise how the timing of the decline is
+described.
