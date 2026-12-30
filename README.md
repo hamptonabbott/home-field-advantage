@@ -6,8 +6,8 @@ Exploratory analysis of NFL home-field advantage, 2000–2023 — 6,175 games fr
 
 Do NFL teams actually play better at home, and is that edge fading? Across **6,175 regular-season
 games (2000–2023)**, home teams won **56.26%** of the time and outscored visitors by an average of
-**+2.23 points**. The advantage is real — but it is eroding: home win rate fell **2.19 percentage
-points**, from a 57.03% average in 2000–2008 to 54.84% in 2015–2023.
+**+2.23 points**. The advantage is real, but it has slipped: home win rate fell **2.19 percentage
+points**, from a 57.03% average in 2000–2008 to 54.84% in 2015–2023. Most of the drop came after 2018.
 
 ![Home win rate by season, 2000–2023](visuals/home_win_trend.png)
 
@@ -45,7 +45,7 @@ jupyter notebook
 
 Run the notebooks in order: `00_setup.ipynb` filters and cleans the games into
 `data/processed/`, then `01_home_field_eda.ipynb` and `02_interpretation.ipynb` produce the charts
-in `visuals/`.
+in `visuals/`. The chart styling is in `notebooks/charts.py`.
 
 ## Data
 
